@@ -25,7 +25,7 @@ The Game starts with an introduction, where the Player is a new crowned Pharao. 
 At the end of the Semester, each group member had to give an individual presentation on a topic related to the project. The topic could be chosen freely.
 The final project presentation can be found here:
 
-[View Presentation](presentation.pdf)
+[View Presentation](Presentation.pdf)
 
 ## Grade
 The Project and the final presentation were evaluated with the German grade **1.0**, which corresponds to a **4.0 GPA**. The evaluation criteria included Gameplay quality, Storytelling aspects, Game balancing, graphics and overall player experience.
